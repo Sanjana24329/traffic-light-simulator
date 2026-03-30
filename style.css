@@ -1,0 +1,71 @@
+
+.bg-container {
+    background: linear-gradient(to right, red, yellow, green);
+    height: 100vh;              /* IMPORTANT */
+    
+    display: flex;              /* IMPORTANT */
+    flex-direction: column;     /* Stack heading + content */
+    
+    justify-content: center;    /* Vertical center */
+    align-items: center;        /* Horizontal center */
+}
+
+.head {
+    font-weight: bold;
+    margin-bottom: 60px;
+     color: white;
+    text-shadow: 
+        0 0 10px red,
+        0 0 20px yellow,
+        0 0 30px green;
+    
+
+}
+
+.button {
+    border-radius: 10px;
+    background-color: #1f1d41;
+    color: #ffffff;
+    width: 70px;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: none;
+}
+
+.button1 {
+    width: 100px;
+    height: 320px;
+    border-radius: 39px;
+    background-color: #1f1d41;
+    backdrop-filter: blur(10px);
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.light {
+    width: 60px;
+    height: 60px;
+   
+    margin: 10px;
+    border-radius: 50%;
+    padding: 20px;
+      background-color: #111;  /* dark OFF */
+    opacity: 1;  
+}
+.active-red {
+    background-color: red;
+    box-shadow: 0 0 25px red;
+}
+
+.active-yellow {
+    background-color: yellow;
+    box-shadow: 0 0 25px yellow;
+}
+
+.active-green {
+    background-color: green;
+    box-shadow: 0 0 25px green;
+}
